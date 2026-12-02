@@ -1,82 +1,497 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T01:56:21Z",
+  "generated_at": "2026-12-02T02:16:32Z",
   "sources": {
     "aks": {
       "product": "AKS",
       "status": "error",
-      "checked_at": "2026-12-01T01:56:21Z",
+      "checked_at": "2026-12-02T02:16:32Z",
       "last_success_at": "2026-11-19T00:20:00Z",
       "error": "HTTP 404"
     },
     "github:argoproj/argo-cd": {
       "product": "Argo CD",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "github:cilium/cilium": {
       "product": "Cilium (OSS)",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "github:kyverno/kyverno": {
       "product": "Kyverno",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "github:kubernetes-sigs/external-dns": {
       "product": "ExternalDNS",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "github:cert-manager/cert-manager": {
       "product": "cert-manager",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "github:goharbor/harbor": {
       "product": "Harbor",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "github:coder/coder": {
       "product": "Coder",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "github:akuity/kargo": {
       "product": "Kargo",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "github:kubernetes/kubernetes": {
       "product": "Kubernetes",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "elastic:kibana": {
       "product": "Kibana",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     },
     "elastic:elasticsearch": {
       "product": "Elasticsearch",
       "status": "ok",
-      "checked_at": "2026-12-01T01:56:21Z",
-      "last_success_at": "2026-12-01T01:56:21Z"
+      "checked_at": "2026-12-02T02:16:32Z",
+      "last_success_at": "2026-12-02T02:16:32Z"
     }
   },
   "alerts": [
+    {
+      "id": "ESA-2026-XQRV-4RJR",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.20, 9.4.5 Security Update (ESA-2026-xqrv-4rjr)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-20-9-4-5-security-update-esa-2026-xqrv-4rjr/392163",
+      "published_at": "2026-12-01T20:18:28Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-141147"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-X995-X24J",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 9.4.8, 9.5.5 Security Update (ESA-2026-x995-x24j)",
+      "url": "https://discuss.elastic.co/t/kibana-9-4-8-9-5-5-security-update-esa-2026-x995-x24j/392162",
+      "published_at": "2026-12-01T20:17:47Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139864"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-WQ2W-G2PG",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.22, 9.4.8, 9.5.5 Security Update (ESA-2026-wq2w-g2pg)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-22-9-4-8-9-5-5-security-update-esa-2026-wq2w-g2pg/392161",
+      "published_at": "2026-12-01T20:17:06Z",
+      "updated_at": null,
+      "severity": "high",
+      "cves": [
+        "CVE-2026-118499"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-WFQ6-CCQC",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 9.4.8, 9.5.5 Security Update (ESA-2026-wfq6-ccqc)",
+      "url": "https://discuss.elastic.co/t/kibana-9-4-8-9-5-5-security-update-esa-2026-wfq6-ccqc/392160",
+      "published_at": "2026-12-01T20:16:46Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139854"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-W7VV-VG5V",
+      "source": "elastic:elasticsearch",
+      "product": "Elasticsearch",
+      "title": "Elasticsearch 8.19.22, 9.4.7, 9.5.3 Security Update (ESA-2026-w7vv-vg5v)",
+      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-22-9-4-7-9-5-3-security-update-esa-2026-w7vv-vg5v/392159",
+      "published_at": "2026-12-01T20:15:44Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-141144"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-Q7XC-73FC",
+      "source": "elastic:elasticsearch",
+      "product": "Elasticsearch",
+      "title": "Elasticsearch 8.19.22, 9.4.8, 9.5.5 Security Update (ESA-2026-q7xc-73fc)",
+      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-22-9-4-8-9-5-5-security-update-esa-2026-q7xc-73fc/392158",
+      "published_at": "2026-12-01T20:15:02Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-119150"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-R2JC-PCJM",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.22, 9.4.8, 9.5.5 Security Update (ESA-2026-r2jc-pcjm)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-22-9-4-8-9-5-5-security-update-esa-2026-r2jc-pcjm/392157",
+      "published_at": "2026-12-01T20:14:42Z",
+      "updated_at": null,
+      "severity": "high",
+      "cves": [
+        "CVE-2026-118062"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-MM47-2QP5",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.22, 9.4.8, 9.5.5 Security Update (ESA-2026-mm47-2qp5)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-22-9-4-8-9-5-5-security-update-esa-2026-mm47-2qp5/392156",
+      "published_at": "2026-12-01T20:13:40Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-119256"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-JRMP-JV2M",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.26, 9.5.7 Security Update (ESA-2026-jrmp-jv2m)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-26-9-5-7-security-update-esa-2026-jrmp-jv2m/392154",
+      "published_at": "2026-12-01T20:12:59Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139896"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-JX2C-3RJP",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.24, 9.5.6 Security Update (ESA-2026-jx2c-3rjp)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-24-9-5-6-security-update-esa-2026-jx2c-3rjp/392153",
+      "published_at": "2026-12-01T20:12:38Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139908"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-J75J-C52X",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.26, 9.5.7 Security Update (ESA-2026-j75j-c52x)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-26-9-5-7-security-update-esa-2026-j75j-c52x/392152",
+      "published_at": "2026-12-01T20:11:36Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139899"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-J72Q-4V7G",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 9.5.6 Security Update (ESA-2026-j72q-4v7g)",
+      "url": "https://discuss.elastic.co/t/kibana-9-5-6-security-update-esa-2026-j72q-4v7g/392150",
+      "published_at": "2026-12-01T20:10:54Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139906"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-F8M4-G8RW",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.25, 9.5.7 Security Update (ESA-2026-f8m4-g8rw)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-25-9-5-7-security-update-esa-2026-f8m4-g8rw/392148",
+      "published_at": "2026-12-01T20:09:31Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139879"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-CGHW-F8J4",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.26, 9.5.7 Security Update (ESA-2026-cghw-f8j4)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-26-9-5-7-security-update-esa-2026-cghw-f8j4/392147",
+      "published_at": "2026-12-01T20:08:51Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139870"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-CHQP-CFMX",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 9.4.8, 9.5.5 Security Update (ESA-2026-chqp-cfmx)",
+      "url": "https://discuss.elastic.co/t/kibana-9-4-8-9-5-5-security-update-esa-2026-chqp-cfmx/392146",
+      "published_at": "2026-12-01T20:08:30Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139865"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-9X3Q-R8CC",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.26, 9.5.7 Security Update (ESA-2026-9x3q-r8cc)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-26-9-5-7-security-update-esa-2026-9x3q-r8cc/392145",
+      "published_at": "2026-12-01T20:07:30Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139909"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-9JGG-HQ2J",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 9.4.8, 9.5.5 Security Update (ESA-2026-9jgg-hq2j)",
+      "url": "https://discuss.elastic.co/t/kibana-9-4-8-9-5-5-security-update-esa-2026-9jgg-hq2j/392144",
+      "published_at": "2026-12-01T20:06:48Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139853"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-9CX3-JR75",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.24, 9.4.9, 9.5.6 Security Update (ESA-2026-9cx3-jr75)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-24-9-4-9-9-5-6-security-update-esa-2026-9cx3-jr75/392143",
+      "published_at": "2026-12-01T20:06:28Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-72646"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-986R-7J4C",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 9.4.8, 9.5.5 Security Update (ESA-2026-986r-7j4c)",
+      "url": "https://discuss.elastic.co/t/kibana-9-4-8-9-5-5-security-update-esa-2026-986r-7j4c/392142",
+      "published_at": "2026-12-01T20:05:26Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-141149"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-6PG9-RQ4G",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 9.4.6, 9.5.2 Security Update (ESA-2026-6pg9-rq4g)",
+      "url": "https://discuss.elastic.co/t/kibana-9-4-6-9-5-2-security-update-esa-2026-6pg9-rq4g/392141",
+      "published_at": "2026-12-01T20:04:45Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139867"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-4FPQ-PMC3",
+      "source": "elastic:elasticsearch",
+      "product": "Elasticsearch",
+      "title": "Elasticsearch 8.19.23, 9.4.8, 9.5.5 Security Update (ESA-2026-4fpq-pmc3)",
+      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-4fpq-pmc3/392140",
+      "published_at": "2026-12-01T20:04:24Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-141150"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-56M8-2R2F",
+      "source": "elastic:elasticsearch",
+      "product": "Elasticsearch",
+      "title": "Elasticsearch 8.19.21, 9.4.6, 9.5.2 Security Update (ESA-2026-56m8-2r2f)",
+      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-21-9-4-6-9-5-2-security-update-esa-2026-56m8-2r2f/392139",
+      "published_at": "2026-12-01T20:03:43Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-139851"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-465J-V7FH",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 9.4.8, 9.5.5 Security Update (ESA-2026-465j-v7fh)",
+      "url": "https://discuss.elastic.co/t/kibana-9-4-8-9-5-5-security-update-esa-2026-465j-v7fh/392138",
+      "published_at": "2026-12-01T20:02:34Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-141152"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "ESA-2026-32H4-V9MG",
+      "source": "elastic:kibana",
+      "product": "Kibana",
+      "title": "Kibana 8.19.23, 9.4.8, 9.5.5 Security Update (ESA-2026-32h4-v9mg)",
+      "url": "https://discuss.elastic.co/t/kibana-8-19-23-9-4-8-9-5-5-security-update-esa-2026-32h4-v9mg/392137",
+      "published_at": "2026-12-01T20:02:13Z",
+      "updated_at": null,
+      "severity": "moderate",
+      "cves": [
+        "CVE-2026-119257"
+      ],
+      "affected_versions": [],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-9C6Q-59RP-6FCM",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "SSH hostname prefix accepts glob characters, applying Coder's SSH settings to every host",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-9c6q-59rp-6fcm",
+      "published_at": "2026-12-01T14:18:30Z",
+      "updated_at": "2026-12-01T14:18:30Z",
+      "severity": "unknown",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: < 2.29.30",
+        "github.com/coder/coder/v2: >= 2.30.0, < 2.34.22",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.37.15",
+        "github.com/coder/coder/v2: >= 2.38.0, < 2.38.11",
+        "github.com/coder/coder/v2: >= 2.39.0, < 2.39.5"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-9632-C46P-9XHM",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "CSRF protection bypassed by repeated slashes in the request path",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-9632-c46p-9xhm",
+      "published_at": "2026-12-01T14:00:30Z",
+      "updated_at": "2026-12-01T14:00:30Z",
+      "severity": "unknown",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: >= 2.20.0, < 2.29.30",
+        "github.com/coder/coder/v2: >= 2.30.0, < 2.34.22",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.37.15"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-X9FV-Q3M2-9Q9H",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Race condition in first-user setup lets an unauthenticated attacker create an extra site owner account",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-x9fv-q3m2-9q9h",
+      "published_at": "2026-12-01T11:53:48Z",
+      "updated_at": "2026-12-01T11:53:48Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: < 2.29.30",
+        "github.com/coder/coder/v2: >= 2.30.0, < 2.34.22",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.37.15",
+        "github.com/coder/coder/v2: >= 2.38.0, < 2.38.11",
+        "github.com/coder/coder/v2: >= 2.39.0, < 2.39.5"
+      ],
+      "patched_versions": []
+    },
     {
       "id": "GHSA-4V5R-X3FQ-3XQ2",
       "source": "github:akuity/kargo",
@@ -205,261 +620,6 @@
       "affected_versions": [
         "github.com/argoproj/argo-cd/v3: >= 3.1.0, < 3.4.15 || >= 3.5.0, < 3.5.9 || >= 3.6.0, < 3.6.3"
       ],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-WWMH-MQWJ",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 9.5.7 Security Update (ESA-2026-wwmh-mqwj)",
-      "url": "https://discuss.elastic.co/t/kibana-9-5-7-security-update-esa-2026-wwmh-mqwj/391848",
-      "published_at": "2026-11-23T20:50:04Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-115296"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-R5J9-VPCF",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 8.19.26, 9.4.10, 9.5.7 Security Update (ESA-2026-r5j9-vpcf)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-26-9-4-10-9-5-7-security-update-esa-2026-r5j9-vpcf/391847",
-      "published_at": "2026-11-23T20:48:46Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133981"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-R2XP-MVHW",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 8.19.26, 9.4.10, 9.5.7 Security Update (ESA-2026-r2xp-mvhw)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-26-9-4-10-9-5-7-security-update-esa-2026-r2xp-mvhw/391846",
-      "published_at": "2026-11-23T20:47:29Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133925"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-PCHW-H75W",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 8.19.24, 9.4.10, 9.5.6 Security Update (ESA-2026-pchw-h75w)",
-      "url": "https://discuss.elastic.co/t/kibana-8-19-24-9-4-10-9-5-6-security-update-esa-2026-pchw-h75w/391845",
-      "published_at": "2026-11-23T20:46:11Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133860"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-J72G-WHPG",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 9.5.7 Security Update (ESA-2026-j72g-whpg)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-9-5-7-security-update-esa-2026-j72g-whpg/391844",
-      "published_at": "2026-11-23T20:44:52Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133891"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-HH8V-HJ8F",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 8.19.26, 9.5.7 Security Update (ESA-2026-hh8v-hj8f)",
-      "url": "https://discuss.elastic.co/t/kibana-8-19-26-9-5-7-security-update-esa-2026-hh8v-hj8f/391843",
-      "published_at": "2026-11-23T20:43:34Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-115291"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-GM9Q-8QVJ",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 8.19.26, 9.4.10, 9.5.7 Security Update (ESA-2026-gm9q-8qvj)",
-      "url": "https://discuss.elastic.co/t/kibana-8-19-26-9-4-10-9-5-7-security-update-esa-2026-gm9q-8qvj/391842",
-      "published_at": "2026-11-23T20:02:57Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133858"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-CWQC-6MQX",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 8.19.24, 9.4.9, 9.5.6 Security Update (ESA-2026-cwqc-6mqx)",
-      "url": "https://discuss.elastic.co/t/kibana-8-19-24-9-4-9-9-5-6-security-update-esa-2026-cwqc-6mqx/391841",
-      "published_at": "2026-11-23T20:01:39Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133984"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-CG7Q-C6WJ",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 8.19.24, 9.4.9, 9.5.6 Security Update (ESA-2026-cg7q-c6wj)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-24-9-4-9-9-5-6-security-update-esa-2026-cg7q-c6wj/391840",
-      "published_at": "2026-11-23T20:00:20Z",
-      "updated_at": null,
-      "severity": "high",
-      "cves": [
-        "CVE-2026-82303"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-9QV3-2RXX",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana and Elastic Agent 8.19.22, 8.19.25, 9.4.7, 9.4.10, 9.5.4, 9.5.7 Security Update (ESA-2026-9qv3-2rxx)",
-      "url": "https://discuss.elastic.co/t/kibana-and-elastic-agent-8-19-22-8-19-25-9-4-7-9-4-10-9-5-4-9-5-7-security-update-esa-2026-9qv3-2rxx/391839",
-      "published_at": "2026-11-23T19:59:03Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-134059"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-83RV-VM88",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 8.19.25, 9.4.9, 9.5.6 Security Update (ESA-2026-83rv-vm88)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-25-9-4-9-9-5-6-security-update-esa-2026-83rv-vm88/391838",
-      "published_at": "2026-11-23T19:57:46Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133930"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-776W-PJ56",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 8.19.24, 9.4.9, 9.5.6 Security Update (ESA-2026-776w-pj56)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-24-9-4-9-9-5-6-security-update-esa-2026-776w-pj56/391837",
-      "published_at": "2026-11-23T19:56:31Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133919"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-5V53-G435",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 8.19.25, 9.5.7 Security Update (ESA-2026-5v53-g435)",
-      "url": "https://discuss.elastic.co/t/kibana-8-19-25-9-5-7-security-update-esa-2026-5v53-g435/391836",
-      "published_at": "2026-11-23T19:55:17Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133857"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-592X-2GXJ",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 9.5.6 Security Update (ESA-2026-592x-2gxj)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-9-5-6-security-update-esa-2026-592x-2gxj/391835",
-      "published_at": "2026-11-23T19:54:04Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133935"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-3XHW-23V3",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 9.5.6 Security Update (ESA-2026-3xhw-23v3)",
-      "url": "https://discuss.elastic.co/t/kibana-9-5-6-security-update-esa-2026-3xhw-23v3/391834",
-      "published_at": "2026-11-23T19:52:51Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133926"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-2P9M-8QH4",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 9.5.7 Security Update (ESA-2026-2p9m-8qh4)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-9-5-7-security-update-esa-2026-2p9m-8qh4/391833",
-      "published_at": "2026-11-23T19:51:38Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133918"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-28V3-QFVC",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 9.5.7 Security Update (ESA-2026-28v3-qfvc)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-9-5-7-security-update-esa-2026-28v3-qfvc/391832",
-      "published_at": "2026-11-23T19:50:23Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-133917"
-      ],
-      "affected_versions": [],
       "patched_versions": []
     },
     {
@@ -605,21 +765,6 @@
         "github.com/argoproj/argo-cd/v2: >= 2.0.0, < 2.6.13 || >= 2.7.0, < 2.7.8",
         "github.com/argoproj/argo-cd: >= 1.3.0, < 2.0.0"
       ],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-VPCG-Q2WH",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch, Logstash 8.19.26, 9.4.10, 9.5.7 and Elastic Cloud Enterprise 3.8.7, 4.2.2 (Java4Shell - CVE-2026-114938) Security Update (ESA-2026-vpcg-q2wh)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-logstash-8-19-26-9-4-10-9-5-7-and-elastic-cloud-enterprise-3-8-7-4-2-2-java4shell-cve-2026-114938-security-update-esa-2026-vpcg-q2wh/391703",
-      "published_at": "2026-11-18T22:01:58Z",
-      "updated_at": null,
-      "severity": "high",
-      "cves": [
-        "CVE-2026-114938"
-      ],
-      "affected_versions": [],
       "patched_versions": []
     },
     {
@@ -771,21 +916,6 @@
         "github.com/coder/coder/v2: >= 2.37.0, < 2.37.9",
         "github.com/coder/coder/v2: >= 2.38.0, < 2.38.5"
       ],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-235",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 8.19.24, 9.4.9, 9.5.6 Security Update (ESA-2026-235)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-24-9-4-9-9-5-6-security-update-esa-2026-235/391372",
-      "published_at": "2026-11-03T16:33:07Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-115715"
-      ],
-      "affected_versions": [],
       "patched_versions": []
     },
     {
@@ -2537,66 +2667,6 @@
       "severity": "high",
       "cves": [
         "CVE-2026-55428"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-MCQQ-FQGF-RXWM",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "SSH config injection via unsanitized server-supplied values in `coder config-ssh`",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-mcqq-fqgf-rxwm",
-      "published_at": "2026-06-12T14:59:12Z",
-      "updated_at": "2026-06-16T22:10:37Z",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-55427"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-F962-QM93-MJ4C",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Unbounded memory allocation in provisioner file upload allows authenticated denial of service",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-f962-qm93-mj4c",
-      "published_at": "2026-06-12T14:59:03Z",
-      "updated_at": "2026-06-16T15:12:35Z",
-      "severity": "unknown",
-      "cves": [
-        "CVE-2026-55079"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: >= 2.24.0, < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-29XF-69GQ-M9JX",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "User-admin role can reset owner account password",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-29xf-69gq-m9jx",
-      "published_at": "2026-06-12T14:58:52Z",
-      "updated_at": "2026-06-16T15:12:17Z",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-55077"
       ],
       "affected_versions": [
         "github.com/coder/coder/v2: < 2.29.17",
