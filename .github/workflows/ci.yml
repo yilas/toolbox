@@ -149,7 +149,7 @@ jobs:
 
   integration-tests:
     name: Microsoft AKS source integration
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -157,13 +157,13 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Smoke test against current MicrosoftDocs AKS source
+      - name: Smoke test against current Microsoft Learn AKS source
         run: |
           python3 - <<'PY'
           from datetime import datetime, timezone
           from scripts.collect_security_advisories import aks_advisories
           alerts = aks_advisories(current=datetime.now(timezone.utc))
-          assert alerts, "No recent AKS bulletins found in the official MicrosoftDocs source"
+          assert alerts, "No recent AKS bulletins found in the official Microsoft Learn source"
           assert all(item["source"] == "aks" and item["url"].startswith("https://learn.microsoft.com/") for item in alerts)
           print("AKS source OK:", len(alerts), "recent bulletins;", alerts[0]["id"])
           PY

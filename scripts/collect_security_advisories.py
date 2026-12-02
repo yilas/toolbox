@@ -21,8 +21,6 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 AKS_URL = "https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview"
-AKS_MARKDOWN_URL = ("https://raw.githubusercontent.com/MicrosoftDocs/azure-aks-docs/"
-                    "main/articles/aks/security-bulletins/overview.md")
 REPOSITORIES = {
     "argoproj/argo-cd": "Argo CD",
     "cilium/cilium": "Cilium (OSS)",
@@ -37,9 +35,8 @@ REPOSITORIES = {
 ELASTIC_RSS = "https://discuss.elastic.co/c/announcements/security-announcements/31.rss"
 OUTPUT = Path("tools/data/security-advisories.json")
 CVE_RE = re.compile(r"\bCVE-\d{4}-\d{4,}\b", re.IGNORECASE)
-AKS_RE = re.compile(r"\bAKS-\d{4}-\d{4}\b", re.IGNORECASE)
+AKS_RE = re.compile(r"\bAKS-\d{4}-\d{3,4}\b", re.IGNORECASE)
 DATE_RE = re.compile(r"^\s*Published\s+date\s*:\s*([A-Za-z]+ \d{1,2}, \d{4})\s*$", re.I)
-AKS_HEADING_RE = re.compile(r"(?m)^##[ \t]+([^\r\n]+)$")
 MAX_BYTES = 5_000_000
 MAX_AGE_DAYS = 365
 MAX_PER_SOURCE = 40
@@ -154,93 +151,101 @@ def github_advisories(repo: str, product: str, *, token: str, current: datetime)
     return sorted(items, key=lambda item: (item["published_at"], item["id"]), reverse=True)[:MAX_PER_SOURCE]
 
 
-def _aks_plain_text(value: str) -> str:
-    """Remove only common Markdown formatting from a display excerpt."""
-    value = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", value)
-    value = value.replace(chr(96), "").replace("**", "").replace("__", "")
-    return " ".join(value.split())
+class AKSBulletinParser(HTMLParser):
+    """Extract bulletin headings, publication dates and first description paragraphs."""
 
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.sections = []
+        self.section = None
+        self.tag = None
+        self.parts = []
+        self.anchor = ""
+        self.description = False
+        self.ignored = None
 
-def _aks_sections(markdown: str) -> list[tuple[str, str]]:
-    """Find level-2 AKS bulletins; never include text from the next section."""
-    headings = list(AKS_HEADING_RE.finditer(markdown))
-    sections = []
-    for index, heading in enumerate(headings):
-        title = heading.group(1).strip()
-        if not AKS_RE.match(title):
-            continue
-        end = headings[index + 1].start() if index + 1 < len(headings) else len(markdown)
-        sections.append((title, markdown[heading.end():end]))
-    return sections
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style"):
+            self.ignored = tag
+        if self.ignored:
+            return
+        if tag in ("h2", "h3", "p"):
+            self.tag = tag
+            self.parts = []
+            self.anchor = dict(attrs).get("id") or ""
+        elif tag == "br" and self.tag:
+            self.parts.append(" ")
 
+    def handle_data(self, data):
+        if self.tag and not self.ignored:
+            self.parts.append(data)
 
-def _aks_date(body: str) -> datetime | None:
-    # MicrosoftDocs publishes **Published date**: and **Published Date**: variants.
-    # Check only the beginning of each bulletin, never a referenced article's date.
-    for line in body.splitlines()[:18]:
-        plain = line.strip().replace("**", "").replace("__", "")
-        match = DATE_RE.match(plain)
-        if not match:
-            continue
-        try:
-            return datetime.strptime(match.group(1), "%B %d, %Y").replace(tzinfo=timezone.utc)
-        except ValueError:
-            return None
-    return None
-
-
-def _aks_description(body: str) -> str:
-    # Extract the first prose paragraph in the Description section, not the
-    # References/Affected Versions/Resolutions sections (which may cite unrelated CVEs).
-    match = re.search(
-        r"(?ms)^###\s+Description\s*$\s*(.*?)(?=^###\s+|^##\s+|\Z)", body
-    )
-    if not match:
-        return ""
-    paragraphs = re.split(r"\n\s*\n", match.group(1).strip())
-    for paragraph in paragraphs:
-        if paragraph and not paragraph.lstrip().startswith(("-", "|", ">", "#")):
-            return _aks_plain_text(paragraph)
-    return ""
-
-
-def _aks_anchor(title: str) -> str:
-    # Microsoft Learn generates heading slugs. Unknown punctuation is stripped;
-    # a changed anchor still opens the authoritative overview page.
-    slug = re.sub(r"[^a-z0-9 -]", "", title.lower())
-    return re.sub(r"\s+", "-", slug.strip())[:180]
+    def handle_endtag(self, tag):
+        if self.ignored:
+            if tag == self.ignored:
+                self.ignored = None
+            return
+        if tag != self.tag:
+            return
+        value = " ".join("".join(self.parts).split())
+        self.tag = None
+        if tag == "h2":
+            self.section = None
+            self.description = False
+            if AKS_RE.match(value):
+                self.section = {"title": value, "anchor": self.anchor,
+                                "date": None, "description": ""}
+                self.sections.append(self.section)
+        elif self.section is not None:
+            if tag == "h3":
+                self.description = value.casefold() == "description"
+            elif tag == "p":
+                if self.section["date"] is None and not self.description:
+                    match = DATE_RE.fullmatch(value)
+                    if match:
+                        try:
+                            self.section["date"] = datetime.strptime(
+                                match.group(1), "%B %d, %Y"
+                            ).replace(tzinfo=timezone.utc)
+                        except ValueError:
+                            pass
+                if self.description and value and not self.section["description"]:
+                    self.section["description"] = value
 
 
 def aks_advisories(*, current: datetime) -> list[dict]:
-    """Parse MicrosoftDocs' public Markdown source, not rendered Learn HTML.
+    """Parse the official Microsoft Learn HTML bulletin page.
 
     Do not infer severity or affected/fixed versions from free-form text.
     """
-    markdown = request_bytes(AKS_MARKDOWN_URL).decode("utf-8-sig")
-    sections = _aks_sections(markdown)
+    parser = AKSBulletinParser()
+    parser.feed(request_bytes(AKS_URL).decode("utf-8-sig"))
+    parser.close()
+    sections = parser.sections
     if not sections:
-        raise ValueError("No AKS bulletin headings in the official Markdown source")
+        raise ValueError("No AKS bulletin headings in the official Microsoft Learn source")
     items = []
     parsed_dates = 0
-    for title, body in sections:
-        date = _aks_date(body)
+    for section in sections:
+        title = section['title']
+        date = section['date']
         if date is None:
-            continue
+            raise ValueError('AKS bulletin heading found without a valid publication date')
         parsed_dates += 1
         published = date.isoformat(timespec="seconds").replace("+00:00", "Z")
         if not recent(published, current=current):
             continue
         bulletin_id = AKS_RE.match(title).group(0).upper()
-        description = _aks_description(body)
+        description = section['description']
         # Only associate CVEs in the heading or opening description paragraph.
         # Some AKS advisories mention unrelated CVEs as historical examples.
         cves = sorted({cve.upper() for cve in CVE_RE.findall(title + " " + description)})[:12]
-        anchor = _aks_anchor(title)
+        anchor = section['anchor']
         items.append({
             "id": bulletin_id,
             "source": "aks",
             "product": "AKS",
-            "title": _aks_plain_text(title)[:240],
+            "title": title[:240],
             "url": AKS_URL + ("#" + anchor if anchor else ""),
             "published_at": published,
             "updated_at": None,
