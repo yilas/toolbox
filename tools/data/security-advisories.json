@@ -1,82 +1,243 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:16:32Z",
+  "generated_at": "2026-12-06T20:27:37Z",
   "sources": {
     "aks": {
       "product": "AKS",
-      "status": "error",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-11-19T00:20:00Z",
-      "error": "HTTP 404"
+      "status": "ok",
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:argoproj/argo-cd": {
       "product": "Argo CD",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:cilium/cilium": {
       "product": "Cilium (OSS)",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:kyverno/kyverno": {
       "product": "Kyverno",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:kubernetes-sigs/external-dns": {
       "product": "ExternalDNS",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:cert-manager/cert-manager": {
       "product": "cert-manager",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:goharbor/harbor": {
       "product": "Harbor",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:coder/coder": {
       "product": "Coder",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:akuity/kargo": {
       "product": "Kargo",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "github:kubernetes/kubernetes": {
       "product": "Kubernetes",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "elastic:kibana": {
       "product": "Kibana",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     },
     "elastic:elasticsearch": {
       "product": "Elasticsearch",
       "status": "ok",
-      "checked_at": "2026-12-02T02:16:32Z",
-      "last_success_at": "2026-12-02T02:16:32Z"
+      "checked_at": "2026-12-06T20:27:37Z",
+      "last_success_at": "2026-12-06T20:27:37Z"
     }
   },
   "alerts": [
+    {
+      "id": "GHSA-C7RH-5F8R-RCXV",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "Path Traversal Vulnerability in Promotion `helm-template` and `kustomize-build` Steps",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-c7rh-5f8r-rcxv",
+      "published_at": "2026-12-04T17:30:11Z",
+      "updated_at": "2026-12-04T17:30:11Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= v0.9.0, < v1.10.5",
+        "ghcr.io/akuity/kargo: >= v0.9.0, < v1.10.5"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-VV3F-3W27-VF83",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "Argument Injection Vulnerability in Promotion `kustomize-build` Step Helm Chart Inflation",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-vv3f-3w27-vf83",
+      "published_at": "2026-12-04T17:29:50Z",
+      "updated_at": "2026-12-04T17:29:50Z",
+      "severity": "critical",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= 1.0.0",
+        "ghcr.io/akuity/kargo: >= 1.0.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-FGW4-W7GP-PG85",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "External Control of Git Configuration Vulnerability in Promotion Git Steps",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-fgw4-w7gp-pg85",
+      "published_at": "2026-12-04T17:29:36Z",
+      "updated_at": "2026-12-04T17:29:36Z",
+      "severity": "critical",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= v0.9.0",
+        "ghcr.io/akuity/kargo: >= v0.9.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-H7GJ-WWQ2-5PX3",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "Link Following Vulnerability in Promotion `helm-template` Step",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-h7gj-wwq2-5px3",
+      "published_at": "2026-12-04T17:29:30Z",
+      "updated_at": "2026-12-04T17:29:30Z",
+      "severity": "critical",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= v0.9.0",
+        "ghcr.io/akuity/kargo: >= v0.9.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-RG8Q-XFCH-P8JF",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "Untrusted Search Path Vulnerability in Promotion `kustomize-build` Step Helm Chart Inflation",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-rg8q-xfch-p8jf",
+      "published_at": "2026-12-04T17:29:23Z",
+      "updated_at": "2026-12-04T17:29:23Z",
+      "severity": "critical",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= 1.0.0",
+        "ghcr.io/akuity/kargo: >= 1.0.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-PWCX-83Q2-6P34",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "SSRF in Promotion http/http-download Steps Enables Access to Cloud Instance Metadata Endpoints Outside Link-Local Ranges",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-pwcx-83q2-6p34",
+      "published_at": "2026-12-04T17:29:18Z",
+      "updated_at": "2026-12-04T17:29:18Z",
+      "severity": "unknown",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= v1.1.0",
+        "ghcr.io/akuity/kargo: >= v1.1.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-F7WQ-HP5C-37FF",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Markdown in user-supplied values lets users add links to notifications",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-f7wq-hp5c-37ff",
+      "published_at": "2026-12-04T12:20:26Z",
+      "updated_at": "2026-12-04T12:20:26Z",
+      "severity": "low",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: >= 2.17.0, < 2.34.9",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.35.7",
+        "github.com/coder/coder/v2: >= 2.36.0, < 2.36.4"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-2PQM-6QQ9-H4QP",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Rate limits bypassed by repeated slashes in the request path",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-2pqm-6qq9-h4qp",
+      "published_at": "2026-12-04T11:59:07Z",
+      "updated_at": "2026-12-04T11:59:07Z",
+      "severity": "low",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: >= 2.20.0, < 2.34.10",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.35.8"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-XRXH-8542-73G6",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Open redirect in GitHub device flow sign-in via the `redirect` parameter",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-xrxh-8542-73g6",
+      "published_at": "2026-12-04T11:33:42Z",
+      "updated_at": "2026-12-04T11:33:42Z",
+      "severity": "low",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: < 2.34.7",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.35.3"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-R3VQ-3M7G-CWW5",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Workspace agent API ignores owner suspension, letting suspended users keep credential access",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-r3vq-3m7g-cww5",
+      "published_at": "2026-12-04T10:30:01Z",
+      "updated_at": "2026-12-04T10:30:01Z",
+      "severity": "unknown",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: < 2.34.9",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.35.7",
+        "github.com/coder/coder/v2: >= 2.36.0, < 2.36.4"
+      ],
+      "patched_versions": []
+    },
     {
       "id": "ESA-2026-XQRV-4RJR",
       "source": "elastic:kibana",
@@ -2597,86 +2758,6 @@
       "patched_versions": []
     },
     {
-      "id": "GHSA-2MG2-P7R7-G27F",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Zip upload decompression lacks aggregate size limit, enabling denial of service",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-2mg2-p7r7-g27f",
-      "published_at": "2026-06-12T14:59:48Z",
-      "updated_at": "2026-06-16T15:12:25Z",
-      "severity": "unknown",
-      "cves": [
-        "CVE-2026-55078"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: >= 2.17.0, < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-5G4W-3VW9-478W",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Subdomain workspace app routing trusts unauthenticated X-Forwarded-Host header, enabling cross-app data access",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-5g4w-3vw9-478w",
-      "published_at": "2026-06-12T14:59:42Z",
-      "updated_at": "2026-06-16T22:10:54Z",
-      "severity": "unknown",
-      "cves": [
-        "CVE-2026-55430"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-9RJW-3GWP-F59V",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Workspace app upsert allows cross-workspace agent rebinding via user-controlled app ID",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-9rjw-3gwp-f59v",
-      "published_at": "2026-06-12T14:59:28Z",
-      "updated_at": "2026-06-16T22:10:49Z",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-55429"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-WRQ8-FCV5-8HVP",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Agent-supplied AllowedIPs not validated by tailnet coordinator allows route hijacking",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-wrq8-fcv5-8hvp",
-      "published_at": "2026-06-12T14:59:19Z",
-      "updated_at": "2026-06-16T22:10:43Z",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-55428"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
       "id": "GHSA-3FCV-JVFP-M4Q9",
       "source": "github:cilium/cilium",
       "product": "Cilium (OSS)",
@@ -2734,7 +2815,7 @@
       "source": "aks",
       "product": "AKS",
       "title": "AKS-2026-0004 Azure Monitor Container Insights add-on uses nodes/proxy permission in Kubernetes versions < 1.33",
-      "url": "https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2026-0004-azure-monitor-container-insights-add-on-uses-nodesproxy-permission-in-kubernetes-versions-133",
+      "url": "https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2026-0004-azure-monitor-container-insights-add-on-uses-nodesproxy-permission-in-kubernetes-versions--133",
       "published_at": "2026-05-11T00:00:00Z",
       "updated_at": null,
       "severity": "unknown",
@@ -2765,7 +2846,7 @@
       "source": "aks",
       "product": "AKS",
       "title": "AKS-2026-0003 AKS Advisory & Mitigation Guide for CVE-2026-31431 (Copy Fail)",
-      "url": "https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2026-0003-aks-advisory-mitigation-guide-for-cve-2026-31431-copy-fail",
+      "url": "https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2026-0003-aks-advisory--mitigation-guide-for-cve-2026-31431-copy-fail",
       "published_at": "2026-05-01T00:00:00Z",
       "updated_at": null,
       "severity": "unknown",
@@ -3135,20 +3216,6 @@
         "ghcr.io/akuity/kargo: <= 1.8.6"
       ],
       "patched_versions": []
-    },
-    {
-      "id": "AKS-2025-0013",
-      "source": "aks",
-      "product": "AKS",
-      "title": "AKS-2025-0013 Portworx Half-Blind SSRF in kube-controller-manager",
-      "url": "https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2025-0013-portworx-half-blind-ssrf-in-kube-controller-manager",
-      "published_at": "2025-12-01T00:00:00Z",
-      "updated_at": null,
-      "severity": "unknown",
-      "cves": [],
-      "affected_versions": [],
-      "patched_versions": [],
-      "summary": "This bulletin provides an update regarding a recent vulnerability in the Kubernetes kube-controller-manager when using the in-tree Portworx StorageClass. This issue allows authorized users to leak arbitrary information from unprotected endpoints in the control plane’s host network (including link-local or loopback serv"
     }
   ]
 }
