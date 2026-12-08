@@ -1,78 +1,78 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:27:37Z",
+  "generated_at": "2026-12-08T01:56:14Z",
   "sources": {
     "aks": {
       "product": "AKS",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:argoproj/argo-cd": {
       "product": "Argo CD",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:cilium/cilium": {
       "product": "Cilium (OSS)",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:kyverno/kyverno": {
       "product": "Kyverno",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:kubernetes-sigs/external-dns": {
       "product": "ExternalDNS",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:cert-manager/cert-manager": {
       "product": "cert-manager",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:goharbor/harbor": {
       "product": "Harbor",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:coder/coder": {
       "product": "Coder",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:akuity/kargo": {
       "product": "Kargo",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "github:kubernetes/kubernetes": {
       "product": "Kubernetes",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "elastic:kibana": {
       "product": "Kibana",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     },
     "elastic:elasticsearch": {
       "product": "Elasticsearch",
       "status": "ok",
-      "checked_at": "2026-12-06T20:27:37Z",
-      "last_success_at": "2026-12-06T20:27:37Z"
+      "checked_at": "2026-12-08T01:56:14Z",
+      "last_success_at": "2026-12-08T01:56:14Z"
     }
   },
   "alerts": [
@@ -549,51 +549,6 @@
       "severity": "moderate",
       "cves": [
         "CVE-2026-141150"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-56M8-2R2F",
-      "source": "elastic:elasticsearch",
-      "product": "Elasticsearch",
-      "title": "Elasticsearch 8.19.21, 9.4.6, 9.5.2 Security Update (ESA-2026-56m8-2r2f)",
-      "url": "https://discuss.elastic.co/t/elasticsearch-8-19-21-9-4-6-9-5-2-security-update-esa-2026-56m8-2r2f/392139",
-      "published_at": "2026-12-01T20:03:43Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-139851"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-465J-V7FH",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 9.4.8, 9.5.5 Security Update (ESA-2026-465j-v7fh)",
-      "url": "https://discuss.elastic.co/t/kibana-9-4-8-9-5-5-security-update-esa-2026-465j-v7fh/392138",
-      "published_at": "2026-12-01T20:02:34Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-141152"
-      ],
-      "affected_versions": [],
-      "patched_versions": []
-    },
-    {
-      "id": "ESA-2026-32H4-V9MG",
-      "source": "elastic:kibana",
-      "product": "Kibana",
-      "title": "Kibana 8.19.23, 9.4.8, 9.5.5 Security Update (ESA-2026-32h4-v9mg)",
-      "url": "https://discuss.elastic.co/t/kibana-8-19-23-9-4-8-9-5-5-security-update-esa-2026-32h4-v9mg/392137",
-      "published_at": "2026-12-01T20:02:13Z",
-      "updated_at": null,
-      "severity": "moderate",
-      "cves": [
-        "CVE-2026-119257"
       ],
       "affected_versions": [],
       "patched_versions": []
@@ -1782,7 +1737,7 @@
       "title": "A Jsonnet import can read files from the repo-server",
       "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-m3vr-7329-44ww",
       "published_at": "2026-10-07T15:58:41Z",
-      "updated_at": "2026-11-20T03:13:07Z",
+      "updated_at": "2026-12-07T17:45:53Z",
       "severity": "critical",
       "cves": [
         "CVE-2026-113672"
