@@ -1,81 +1,168 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T01:56:14Z",
+  "generated_at": "2026-12-09T20:50:34Z",
   "sources": {
     "aks": {
       "product": "AKS",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:argoproj/argo-cd": {
       "product": "Argo CD",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:cilium/cilium": {
       "product": "Cilium (OSS)",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:kyverno/kyverno": {
       "product": "Kyverno",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:kubernetes-sigs/external-dns": {
       "product": "ExternalDNS",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:cert-manager/cert-manager": {
       "product": "cert-manager",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:goharbor/harbor": {
       "product": "Harbor",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:coder/coder": {
       "product": "Coder",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:akuity/kargo": {
       "product": "Kargo",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "github:kubernetes/kubernetes": {
       "product": "Kubernetes",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "elastic:kibana": {
       "product": "Kibana",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     },
     "elastic:elasticsearch": {
       "product": "Elasticsearch",
       "status": "ok",
-      "checked_at": "2026-12-08T01:56:14Z",
-      "last_success_at": "2026-12-08T01:56:14Z"
+      "checked_at": "2026-12-09T20:50:34Z",
+      "last_success_at": "2026-12-09T20:50:34Z"
     }
   },
   "alerts": [
+    {
+      "id": "GHSA-5HMG-J55Q-CX5P",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Group sync could add users to groups in another organization",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-5hmg-j55q-cx5p",
+      "published_at": "2026-12-09T16:50:35Z",
+      "updated_at": "2026-12-09T16:50:35Z",
+      "severity": "unknown",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: >= 2.16.0, < 2.34.18",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.38.6"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-7MMM-XX5G-CQRC",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Workspace app proxy forwarded the caller's session token to the app",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-7mmm-xx5g-cqrc",
+      "published_at": "2026-12-09T16:08:34Z",
+      "updated_at": "2026-12-09T16:08:34Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: < 2.34.23",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.38.12",
+        "github.com/coder/coder/v2: >= 2.39.0, < 2.39.6"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-X932-CJJG-377Q",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "`coder config-ssh` let deployments set SSH options that run local commands",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-x932-cjjg-377q",
+      "published_at": "2026-12-09T15:24:58Z",
+      "updated_at": "2026-12-09T15:24:58Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: < 2.34.23",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.38.12",
+        "github.com/coder/coder/v2: >= 2.39.0, < 2.39.6",
+        "github.com/coder/coder/v2: >= 2.40.0, < 2.40.1"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-9JW5-958P-75PV",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Crafted dashboard link could run an attacker's command in another user's workspace terminal without confirmation",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-9jw5-958p-75pv",
+      "published_at": "2026-12-09T15:01:11Z",
+      "updated_at": "2026-12-09T15:01:11Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.23",
+        "github.com/coder/coder/v2: >= 2.38.0, < 2.38.12",
+        "github.com/coder/coder/v2: >= 2.39.0, < 2.39.6",
+        "github.com/coder/coder/v2: >= 2.40.0, < 2.40.1"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-3FMR-8RPV-59J7",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Dashboard session token check accepted look-alike hosts in external app links",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-3fmr-8rpv-59j7",
+      "published_at": "2026-12-09T13:00:51Z",
+      "updated_at": "2026-12-09T13:00:51Z",
+      "severity": "low",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: >= 2.34.14, < 2.34.23",
+        "github.com/coder/coder/v2: >= 2.38.2, < 2.38.12",
+        "github.com/coder/coder/v2: >= 2.39.0, < 2.39.6",
+        "github.com/coder/coder/v2: >= 2.40.0, < 2.40.1"
+      ],
+      "patched_versions": []
+    },
     {
       "id": "GHSA-C7RH-5F8R-RCXV",
       "source": "github:akuity/kargo",
@@ -2611,102 +2698,6 @@
         "CVE-2026-55434"
       ],
       "affected_versions": [
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-H58C-XCCX-75M3",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Stored HTML injection via unescaped ApplicationName and LogoURL appearance settings",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-h58c-xccx-75m3",
-      "published_at": "2026-06-12T15:00:35Z",
-      "updated_at": "2026-06-12T15:00:35Z",
-      "severity": "low",
-      "cves": [],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-JQJ2-X4C5-JFXM",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Devcontainer recreate endpoint missing write authorization allows read-only roles to destroy containers",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-jqj2-x4c5-jfxm",
-      "published_at": "2026-06-12T15:00:29Z",
-      "updated_at": "2026-06-16T22:11:09Z",
-      "severity": "unknown",
-      "cves": [
-        "CVE-2026-55433"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-8FXQ-53RX-PH5F",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Login endpoint user enumeration via timing-defense placeholder in password comparison",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-8fxq-53rx-ph5f",
-      "published_at": "2026-06-12T15:00:21Z",
-      "updated_at": "2026-06-12T15:00:21Z",
-      "severity": "low",
-      "cves": [],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-X9QQ-2QH5-8RXF",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Sub-agent app registration bypasses template port-sharing policy enforcement",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-x9qq-2qh5-8rxf",
-      "published_at": "2026-06-12T15:00:13Z",
-      "updated_at": "2026-06-16T22:11:06Z",
-      "severity": "unknown",
-      "cves": [
-        "CVE-2026-55432"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-V54H-CP2W-9X4G",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Session token leaked to arbitrary hosts via `coder open app` for external workspace apps",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-v54h-cp2w-9x4g",
-      "published_at": "2026-06-12T15:00:01Z",
-      "updated_at": "2026-06-16T22:10:59Z",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-55431"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: < 2.29.17",
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
         "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
         "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
       ],
