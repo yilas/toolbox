@@ -1,81 +1,147 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T13:22:30Z",
+  "generated_at": "2026-12-17T05:46:22Z",
   "sources": {
     "aks": {
       "product": "AKS",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:argoproj/argo-cd": {
       "product": "Argo CD",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:cilium/cilium": {
       "product": "Cilium (OSS)",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:kyverno/kyverno": {
       "product": "Kyverno",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:kubernetes-sigs/external-dns": {
       "product": "ExternalDNS",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:cert-manager/cert-manager": {
       "product": "cert-manager",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:goharbor/harbor": {
       "product": "Harbor",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:coder/coder": {
       "product": "Coder",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:akuity/kargo": {
       "product": "Kargo",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "github:kubernetes/kubernetes": {
       "product": "Kubernetes",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "elastic:kibana": {
       "product": "Kibana",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     },
     "elastic:elasticsearch": {
       "product": "Elasticsearch",
       "status": "ok",
-      "checked_at": "2026-12-13T13:22:30Z",
-      "last_success_at": "2026-12-13T13:22:30Z"
+      "checked_at": "2026-12-17T05:46:22Z",
+      "last_success_at": "2026-12-17T05:46:22Z"
     }
   },
   "alerts": [
+    {
+      "id": "GHSA-88WR-8QW5-5GWV",
+      "source": "github:argoproj/argo-cd",
+      "product": "Argo CD",
+      "title": "Stored XSS via unescaped Application status in the status badge",
+      "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-88wr-8qw5-5gwv",
+      "published_at": "2026-12-15T21:53:30Z",
+      "updated_at": "2026-12-15T21:53:31Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "github.com/argoproj/argo-cd/v2: >= 2.0.0",
+        "github.com/argoproj/argo-cd/v3: >= 3.0.0, < 3.4.19 || >= 3.5.0, < 3.5.13 || >= 3.6.0, < 3.6.7",
+        "github.com/argoproj/argo-cd: >= 1.2.0, < 2.0.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-FJHC-M6C2-3224",
+      "source": "github:argoproj/argo-cd",
+      "product": "Argo CD",
+      "title": "Extension proxy forwards client-supplied user group and target cluster headers to backends",
+      "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-fjhc-m6c2-3224",
+      "published_at": "2026-12-15T21:53:29Z",
+      "updated_at": "2026-12-15T21:53:30Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "github.com/argoproj/argo-cd/v2: >= 2.9.0",
+        "github.com/argoproj/argo-cd/v3: >= 3.0.0, < 3.4.19 || >= 3.5.0, < 3.5.13 || >= 3.6.0, < 3.6.7"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-43VJ-MR2C-F2GW",
+      "source": "github:argoproj/argo-cd",
+      "product": "Argo CD",
+      "title": "A Kustomize Helm release name can run commands in the repo-server",
+      "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw",
+      "published_at": "2026-12-15T21:53:28Z",
+      "updated_at": "2026-12-15T21:53:28Z",
+      "severity": "critical",
+      "cves": [],
+      "affected_versions": [
+        "github.com/argoproj/argo-cd/v2: >= 2.1.0",
+        "github.com/argoproj/argo-cd/v3: >= 3.0.0, < 3.4.19 || >= 3.5.0, < 3.5.13 || >= 3.6.0, < 3.6.7"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-32J2-VQVW-HJ3M",
+      "source": "github:argoproj/argo-cd",
+      "product": "Argo CD",
+      "title": "Symlinks into .git let a repository run commands on the repo-server",
+      "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m",
+      "published_at": "2026-12-15T21:53:27Z",
+      "updated_at": "2026-12-15T21:53:27Z",
+      "severity": "critical",
+      "cves": [],
+      "affected_versions": [
+        "github.com/argoproj/argo-cd/v2: >= 2.0.0",
+        "github.com/argoproj/argo-cd/v3: >= 3.0.0, < 3.4.19 || >= 3.5.0, < 3.5.13 || >= 3.6.0, < 3.6.7",
+        "github.com/argoproj/argo-cd: >= 1.8.0, < 2.0.0"
+      ],
+      "patched_versions": []
+    },
     {
       "id": "GHSA-5HMG-J55Q-CX5P",
       "source": "github:coder/coder",
