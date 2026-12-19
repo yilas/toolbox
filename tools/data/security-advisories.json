@@ -1,81 +1,180 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:46:22Z",
+  "generated_at": "2026-12-19T11:58:04Z",
   "sources": {
     "aks": {
       "product": "AKS",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:argoproj/argo-cd": {
       "product": "Argo CD",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:cilium/cilium": {
       "product": "Cilium (OSS)",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:kyverno/kyverno": {
       "product": "Kyverno",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:kubernetes-sigs/external-dns": {
       "product": "ExternalDNS",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:cert-manager/cert-manager": {
       "product": "cert-manager",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:goharbor/harbor": {
       "product": "Harbor",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:coder/coder": {
       "product": "Coder",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:akuity/kargo": {
       "product": "Kargo",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "github:kubernetes/kubernetes": {
       "product": "Kubernetes",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "elastic:kibana": {
       "product": "Kibana",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     },
     "elastic:elasticsearch": {
       "product": "Elasticsearch",
       "status": "ok",
-      "checked_at": "2026-12-17T05:46:22Z",
-      "last_success_at": "2026-12-17T05:46:22Z"
+      "checked_at": "2026-12-19T11:58:04Z",
+      "last_success_at": "2026-12-19T11:58:04Z"
     }
   },
   "alerts": [
+    {
+      "id": "GHSA-CJ2F-3GWR-64W9",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "Missing Authorization Vulnerability in `repoCredentials()` Expression Function",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-cj2f-3gwr-64w9",
+      "published_at": "2026-12-18T15:32:47Z",
+      "updated_at": "2026-12-19T01:51:45Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= v1.12.0",
+        "ghcr.io/akuity/kargo: >= v1.12.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-F476-MX59-CJH8",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "Insufficiently Protected Credentials Vulnerability in Promotion `git-clone` Step",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-f476-mx59-cjh8",
+      "published_at": "2026-12-18T15:32:46Z",
+      "updated_at": "2026-12-18T15:32:46Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= v1.9.0",
+        "ghcr.io/akuity/kargo: >= v1.9.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-949P-FPW3-9722",
+      "source": "github:akuity/kargo",
+      "product": "Kargo",
+      "title": "Incorrect Authorization Vulnerability in Project Creation Permits Hijacking of Retained Project Namespaces",
+      "url": "https://github.com/akuity/kargo/security/advisories/GHSA-949p-fpw3-9722",
+      "published_at": "2026-12-18T15:32:45Z",
+      "updated_at": "2026-12-18T15:32:45Z",
+      "severity": "high",
+      "cves": [],
+      "affected_versions": [
+        "ghcr.io/akuity/kargo-charts/kargo: >= v1.7.0",
+        "ghcr.io/akuity/kargo: >= v1.7.0"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-GJ73-V86P-G5J8",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "AI Gateway accepts app-only and wrong-audience OAuth2 tokens",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-gj73-v86p-g5j8",
+      "published_at": "2026-12-17T09:30:54Z",
+      "updated_at": "2026-12-17T09:30:54Z",
+      "severity": "unknown",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: >= 2.27.0, < 2.34.24",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.38.13",
+        "github.com/coder/coder/v2: >= 2.39.0, < 2.39.7",
+        "github.com/coder/coder/v2: >= 2.40.0, < 2.40.2"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "GHSA-5CJR-PJ57-MFGP",
+      "source": "github:coder/coder",
+      "product": "Coder",
+      "title": "Workspace agent can change git metadata of another user's chat",
+      "url": "https://github.com/coder/coder/security/advisories/GHSA-5cjr-pj57-mfgp",
+      "published_at": "2026-12-17T08:47:45Z",
+      "updated_at": "2026-12-17T08:47:45Z",
+      "severity": "low",
+      "cves": [],
+      "affected_versions": [
+        "github.com/coder/coder/v2: >= 2.32.0, < 2.34.24",
+        "github.com/coder/coder/v2: >= 2.35.0, < 2.38.13",
+        "github.com/coder/coder/v2: >= 2.39.0, < 2.39.7"
+      ],
+      "patched_versions": []
+    },
+    {
+      "id": "AKS-2026-0010",
+      "source": "aks",
+      "product": "AKS",
+      "title": "AKS-2026-0010 AKS advisory and mitigation guide for CVE-2026-145930 (Dirty Wrap)",
+      "url": "https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2026-0010-aks-advisory-and-mitigation-guide-for-cve-2026-145930-dirty-wrap",
+      "published_at": "2026-12-17T00:00:00Z",
+      "updated_at": null,
+      "severity": "unknown",
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "affected_versions": [],
+      "patched_versions": [],
+      "summary": "This security bulletin provides an update on a Linux kernel local privilege escalation (LPE) vulnerability in kernel TLS (kTLS), publicly disclosed on December 16, 2026. The vulnerability is tracked as CVE-2026-145930 and is referred to as \"Dirty Wrap\"."
+    },
     {
       "id": "GHSA-88WR-8QW5-5GWV",
       "source": "github:argoproj/argo-cd",
@@ -228,6 +327,20 @@
         "github.com/coder/coder/v2: >= 2.40.0, < 2.40.1"
       ],
       "patched_versions": []
+    },
+    {
+      "id": "AKS-2026-0009",
+      "source": "aks",
+      "product": "AKS",
+      "title": "AKS-2026-0009 Kubernetes control plane vulnerabilities: kube-apiserver remote code execution and garbage collector token disclosure",
+      "url": "https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2026-0009-kubernetes-control-plane-vulnerabilities-kube-apiserver-remote-code-execution-and-garbage-collector-token-disclosure",
+      "published_at": "2026-12-09T00:00:00Z",
+      "updated_at": null,
+      "severity": "unknown",
+      "cves": [],
+      "affected_versions": [],
+      "patched_versions": [],
+      "summary": "This security bulletin provides an update on two recently disclosed Kubernetes vulnerabilities that affect control plane components."
     },
     {
       "id": "GHSA-C7RH-5F8R-RCXV",
@@ -2727,43 +2840,6 @@
       ],
       "affected_versions": [
         "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-84RM-42XW-MX52",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "AI Bridge Proxy skips TLS certificate verification in default configuration",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-84rm-42xw-mx52",
-      "published_at": "2026-06-12T15:00:56Z",
-      "updated_at": "2026-06-16T22:11:24Z",
-      "severity": "high",
-      "cves": [
-        "CVE-2026-55436"
-      ],
-      "affected_versions": [
-        "github.com/coder/coder/v2: >= 2.30.0, < 2.32.7",
-        "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
-        "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
-      ],
-      "patched_versions": []
-    },
-    {
-      "id": "GHSA-F5VP-W269-392G",
-      "source": "github:coder/coder",
-      "product": "Coder",
-      "title": "Denial of service via unbounded request body in AI Bridge provider endpoints",
-      "url": "https://github.com/coder/coder/security/advisories/GHSA-f5vp-w269-392g",
-      "published_at": "2026-06-12T15:00:42Z",
-      "updated_at": "2026-06-16T22:11:13Z",
-      "severity": "unknown",
-      "cves": [
-        "CVE-2026-55434"
-      ],
-      "affected_versions": [
         "github.com/coder/coder/v2: >= 2.33.0, < 2.33.8",
         "github.com/coder/coder/v2: >= 2.34.0, < 2.34.2"
       ],
